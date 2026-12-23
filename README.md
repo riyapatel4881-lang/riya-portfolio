@@ -11,17 +11,23 @@ I am learning programming and software development.
 - Class X: 82%
 
 ## Skills
+- Basic Computer Knowledge
+-Currently learning programming basics
+-Quick Learner
+-Team Work
 - C Programming
 - Teamwork
-- HTML
+
+##Area of interst
+
+-Web Development
+-Artificial Intelligence / ML
 
 ## My Projects
 
 ### 1. Library Management System (C)
 A console-based application to add, search, issue, return, and display books in a library using functions, arrays, and file handling.
 
-## Interests
-Programming, Software Development, Artificial Intelligence, and Learning New Technologies
 
 ## Languages
 Hindi, English
